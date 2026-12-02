@@ -46,7 +46,7 @@ def main():
     base = config['base_url']
     schemas = request(base, '/object_info')
     entries = [{'path': str(x), 'sha256': digest(x), 'image_index': i+1} for i, x in enumerate(paths)]
-    prefix = 'character-sheet-qwen/sheet-' + uuid.uuid4().hex
+    prefix = 'character-sheet-local/sheet-' + uuid.uuid4().hex
     graph = build_graph(config, [x.name for x in paths], prompt, negative, prefix)
     validate(graph, schemas)
     log = {'created_at': datetime.now(timezone.utc).isoformat(), 'state': 'prepared',

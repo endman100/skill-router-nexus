@@ -210,7 +210,7 @@ def main():
     if args.instruction_file:
         prompt += "\n" + args.instruction_file.read_text(encoding="utf-8-sig")
     inventory = [{"path": str(path), "sha256": digest(path), "role": "original" if i < len(originals) else "guide_or_target", "image_index": i+1} for i, path in enumerate(paths)]
-    prefix = "character-sheet-qwen/" + uuid.uuid4().hex
+    prefix = "character-sheet-local/" + uuid.uuid4().hex
     names = [path.name for path in paths]
     graph = build_graph(config, names, prompt, templates["negative"], prefix)
     validate(graph, schemas)

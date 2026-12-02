@@ -408,10 +408,10 @@
         "Node name for S&R": "SaveImage"
       },
       "widgets_values": [
-        "character-sheet-qwen/sheet-20d6663d366647a48aa62bc58a489258"
+        "character-sheet-local/sheet-20d6663d366647a48aa62bc58a489258"
       ],
       "widgets_values_named": {
-        "filename_prefix": "character-sheet-qwen/sheet-20d6663d366647a48aa62bc58a489258"
+        "filename_prefix": "character-sheet-local/sheet-20d6663d366647a48aa62bc58a489258"
       }
     },
     {
@@ -487,11 +487,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "character-sheet-qwen-layout-guide.png",
+        "character-sheet-local-layout-guide.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "character-sheet-qwen-layout-guide.png"
+        "image": "character-sheet-local-layout-guide.png"
       }
     }
   ],

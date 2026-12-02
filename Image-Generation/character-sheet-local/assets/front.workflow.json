@@ -399,10 +399,10 @@
         "Node name for S&R": "SaveImage"
       },
       "widgets_values": [
-        "character-sheet-qwen/front"
+        "character-sheet-local/front"
       ],
       "widgets_values_named": {
-        "filename_prefix": "character-sheet-qwen/front"
+        "filename_prefix": "character-sheet-local/front"
       }
     },
     {
