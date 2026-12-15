@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scene Sheet (Images API)"
+  short_description: "Generate scene views and details via Images API"
+  default_prompt: "Use $scene-sheet to generate a six-panel scene sheet from my references, with three eye-level views and three design details."

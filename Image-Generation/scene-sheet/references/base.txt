@@ -1,0 +1,5 @@
+{references}
+Create one complete scene source image. Scene brief: {scene}
+{view} Use a horizontal eye-level camera with natural perspective.
+Preserve the specified rendering style, major features, arrangement, materials, time and lighting.
+Fill the frame with the environment. Omit added labels, borders, collage, overhead views, cutaways and unrequested people.

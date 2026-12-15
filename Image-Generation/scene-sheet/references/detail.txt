@@ -1,0 +1,4 @@
+{references}
+Create one close-up of {detail}. Scene brief: {scene}
+Preserve its exact design, material, color, placement and rendering style. Keep the object in its scene context, at a readable scale.
+Show the requested detail as one image, with no whole-scene framing, added text, or borders.

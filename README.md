@@ -110,6 +110,8 @@ skill-router-nexus/<category>/<subcategory>/<skill-name>/SKILL.md
 
 Use the first path for ordinary single-level categories and the second path only for categories declared in `category-taxonomy.json`. The second level is a real parent-child hierarchy, not provider metadata. Categories absent from the taxonomy remain single-level.
 
+For scene setting sheets, use the [Images API skill](Image-Generation/scene-sheet/SKILL.md) or the [Codex ImageGen skill](Image-Generation/scene-sheet-codex/SKILL.md).
+
 ### Adding a New Skill
 
 1. Read the "分類與 Skill 命名規範" and "新增 Skill 與分類分裂決策流程" sections in `SKILL.md`

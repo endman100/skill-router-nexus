@@ -1,0 +1,6 @@
+{references}
+Create one full scene image for view {asset}. Scene brief: {scene}
+{view}
+Keep objects, openings and light sources fixed in world space. Change only the camera position and direction, keeping its eye-level height and horizontal sightline.
+Keep the same design, palette, materials, time and rendering style. Let objects be occluded or fall behind the camera naturally.
+Complete unseen areas minimally and coherently. Omit unrequested people, additional decor, labels and borders.
