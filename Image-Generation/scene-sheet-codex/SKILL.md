@@ -1,11 +1,11 @@
 ---
-name: scene-sheet
-description: Generate scene setting sheets from a prompt or reference images using ImageGen, with three horizontal eye-level views including a reverse view, plus three design details in a six-panel layout. Use for 場景設定表、房間多視圖、環境設定圖 and reusable interior or outdoor background sheets.
+name: scene-sheet-codex
+description: Codex／ImageGen (imagegen skill) version for generating scene setting sheets with three horizontal eye-level views and three design details. Use for 場景設定表、房間多視圖、環境設定圖 and reusable interior or outdoor backgrounds. For the Images API version, use scene-sheet (../scene-sheet/SKILL.md).
 ---
 
-# Scene Sheet
+# Scene Sheet (Codex)
 
-用 ImageGen 分張生成場景與細節，再用 Python 拼版。保留輸入指定的畫風；不用 3D 建模、俯視配置圖或測量流程。
+用 Codex 的 [imagegen skill](../imagegen/SKILL.md) 分張生成場景與細節，再用 Python 拼版。保留輸入指定的畫風；不用 3D 建模、俯視配置圖或測量流程。使用 OpenRouter 或 OpenAI Images API 時，請改用 [scene-sheet](../scene-sheet/SKILL.md)。
 
 ## Workflow
 
