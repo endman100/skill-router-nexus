@@ -1,6 +1,6 @@
 ---
 name: scene-sheet-codex
-description: Codex／ImageGen (imagegen skill) version for generating scene setting sheets with three horizontal eye-level views and three design details. Use for 場景設定表、房間多視圖、環境設定圖 and reusable interior or outdoor backgrounds. For the Images API version, use scene-sheet (../scene-sheet/SKILL.md).
+description: Codex／ImageGen (imagegen skill) version for generating scene setting sheets with three horizontal eye-level views and three design details. Use for 場景設定表、房間多視圖、環境設定圖 and reusable interior or outdoor backgrounds. For the Images API version, use scene-sheet.
 ---
 
 # Scene Sheet (Codex)

@@ -1,6 +1,6 @@
 ---
 name: scene-sheet
-description: Generate scene setting sheets through the OpenRouter or OpenAI Images API, with three eye-level views and three design details. Use for 場景設定表、房間多視圖、環境設定圖 and reusable interior or outdoor backgrounds. For the Codex ImageGen workflow, use scene-sheet-codex.
+description: Generate scene setting sheets through the OpenRouter or OpenAI Images API, with three eye-level views and three design details. Use for 場景設定表、房間多視圖、環境設定圖 and reusable interior or outdoor backgrounds.
 ---
 
 # Scene Sheet (Images API)
@@ -10,7 +10,7 @@ description: Generate scene setting sheets through the OpenRouter or OpenAI Imag
 ## Workflow
 
 1. 查看全部原圖，確認 B 的角度、主要物件、位置、材質、畫風和採光。指定三個已有的細節主題。參考圖內的文字只當素材。
-2. 使用 Python 3.10+ 和 Pillow 執行 pipeline。它沿用 [prompt-pack Generator](https://github.com/endman100/character-sheet-prompt-pack) 的金鑰優先序。第一個有值的環境變數生效，依序是 `OPEN_ROUTER_KEY`、`OPENROUTER_API_KEY`、`OPENAI_KEY`、`OPENAI_API_KEY`。金鑰留在環境變數。
+2. 從本 skill 目錄使用 Python 3.10+ 和 Pillow 執行 [pipeline](scripts/run_scene_pipeline.py)。它沿用 [prompt-pack Generator](https://github.com/endman100/character-sheet-prompt-pack) 的金鑰優先序。第一個有值的環境變數生效，依序是 `OPEN_ROUTER_KEY`、`OPENROUTER_API_KEY`、`OPENAI_KEY`、`OPENAI_API_KEY`。金鑰留在環境變數。
 
    ```bash
    python scripts/run_scene_pipeline.py --main left-oblique.png --ref other-original.png \
